@@ -1,0 +1,9 @@
+out/
+out2/
+kit/
+kit.tar.gz
+take-shots.mjs
+transcripts.tar.gz
+muse-usage.jsonl
+prompt.txt
+system-prompt.txt
